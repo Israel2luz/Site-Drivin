@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito", sans-serif;
+}
+
+#header_top {
+    background-color: #0c2b4b;
+    color: #9caab7;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    height: 3vh;
+}
+
+#header_top_left {
+    margin-left: 2%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#header_top_left img {
+    height: 1.5vh;
+}
+
+#header_top_left_1 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#header_top_left_2 {
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    gap: 5px;
+}
+#header_top_left p {
+    padding-right: 20px;
+    padding-left: 5px;
+    padding-top: 15px;
+}   
+
+#header_top_right {
+    margin-right: 2%;
+    display: flex;
+    align-items: center;
+    width: 15%;
+}
+
+#header_top_right p {
+    padding-right: 20px;
+    padding-left: 5px;
+    padding-top: 15px;
+}
+
+#header_top_right img {
+    height: 1.5vh;
+}
+
+.img_redes {
+    height: 100%;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: solid #505b66 1px;
+}
+
+#insta {
+    border: none;
+}
+
+#header_white {
+    height: 7vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#header_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 10vw;
+    border-right: solid #e9ebee 1px;
+}
+
+#header_white_link {
+    margin-left: 50vw;
+    width: 26vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+#header_white_link a {
+    text-decoration: none;
+    color: #0c2b4b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#header_white_link .active_page {
+    color: #f3bd00;
+}
+
+#header_white_getstart {
+    background-color: #f3bd00;
+    height: 100%;
+    width: 11.5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#header_white_getstart a {
+    text-decoration: none;
+    color: #fefdfa;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.carousel-inner {
+    width: 100%;
+    height: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.carousel-item {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.carousel-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #f3bd00;
+}
+.carousel-caption {
+    bottom: 50%;
+    transform: translateX(-42%);
+    margin-bottom: 260px;
+}
+.carousel-caption h5{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+}
+.carousel-caption button {
+    background-color: #f3bd00;
+    color: #fefdfa;
+    font-weight: 700;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 12px;
+    height: 40px;
+    width: 130px;
+    cursor: pointer;
+}
+#botao_our{
+    background-color: white;
+    color: black;
+    font-weight: 700;
+}
+#core{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin-top: -150px;
+}
+#core_texto{
+    width: 50vw;
+    height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+}
+#why{
+    color: #f3bd00;
+    font-size: 11px;
+    font-weight: 800;
+}
+.paragrafo{
+    color: #a3a3a3;
+    font-size: 13px;
+}
+#core_texto_1{
+    margin-left: 400px;
+}
+.title{
+    color: #0c2b4b;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: 1000;
+}
+.title1{
+    color: #0c2b4b;
+    font-size: 15px;
+    font-weight: 700;
+}
+#core_texto_2{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 30px;
+    width: 27vw;
+    margin-left: 400px;
+}
+#check{
+    color: #f3bd00;
+    font-size: 15px;
+}
+#core_fotos{
+    display: flex;
+    width: 50vw;
+    height: 45vh;
+    margin-left: 20px;
+}
+#foto1{
+    width: 30vw;
+    object-fit: cover;
+    display: flex;
+    align-items:end;
+}
+#foto2 img{
+    border: solid white 10px;
+    margin-left: -205px;
+    margin-bottom: -50px;
+}
+#team_title{
+    margin-top: -100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#team_title p{
+    color: #f3bd00;
+    font-size: 11px;
+    font-weight: 800;
+}
+#team_title h3{
+    color: #0c2b4b;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: 1000;
+}
+#
